@@ -31,7 +31,13 @@
       ]
     },
     {
-      "source": "/assets/(.*\\.(css|js))",
+      "source": "/assets/style.css",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=3600" }
+      ]
+    },
+    {
+      "source": "/assets/main.js",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=3600" }
       ]
