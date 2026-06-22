@@ -4,7 +4,11 @@
     {
       "src": "^/$",
       "status": 302,
-      "headers": { "Location": "/es/" }
+      "headers": { "Location": "/en/" }
+    },
+    {
+      "src": "^/en/?$",
+      "dest": "/en/index.html"
     },
     {
       "src": "^/es/?$",
